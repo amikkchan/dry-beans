@@ -1,0 +1,12 @@
+2026-05-02 20:19:59,173 - pyswarms.discrete.binary - INFO - Optimize for 10 iters with {'c1': 0.5, 'c2': 0.3, 'w': 0.9, 'k': 10, 'p': 2}
+2026-05-02 20:20:06,989 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.10550216603073548, best pos: [0 0 0 0 0 1 1 0 0 0 1 1 1 0 0 0]
+2026-05-02 20:23:26,707 - pyswarms.discrete.binary - INFO - Optimize for 10 iters with {'c1': 0.5, 'c2': 0.3, 'w': 0.9, 'k': 10, 'p': 2}
+2026-05-02 20:26:44,622 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.09732728092569261, best pos: [0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0]
+2026-05-02 20:30:05,469 - pyswarms.discrete.binary - INFO - Optimize for 10 iters with {'c1': 0.5, 'c2': 0.3, 'w': 0.9, 'k': 10, 'p': 2}
+2026-05-02 20:33:35,129 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.09815370443329562, best pos: [0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 0]
+2026-05-02 20:34:18,892 - pyswarms.discrete.binary - INFO - Optimize for 50 iters with {'c1': 0.5, 'c2': 0.3, 'w': 0.9, 'k': 10, 'p': 2}
+2026-05-02 21:09:06,460 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.09352519533874276, best pos: [1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1]
+2026-05-02 21:12:18,153 - pyswarms.discrete.binary - INFO - Optimize for 50 iters with {'c1': 0.5, 'c2': 0.3, 'w': 0.9, 'k': 10, 'p': 2}
+2026-05-02 21:36:52,765 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.09369055291510765, best pos: [1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1]
+2026-05-02 21:40:35,155 - pyswarms.discrete.binary - INFO - Optimize for 50 iters with {'c1': 0.5, 'c2': 0.3, 'w': 0.9, 'k': 10, 'p': 2}
+2026-05-02 22:18:30,231 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.09220258523510108, best pos: [0 0 0 0 0 0 0 0 0 0 1 1 1 0 0 1]
